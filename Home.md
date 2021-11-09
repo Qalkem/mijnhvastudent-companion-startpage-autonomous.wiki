@@ -9,6 +9,7 @@ In de Ontwerpfase hebben wij verschillend ontwerpen kunnen creeren. Vervolgens m
 # Bouwfase 👷
  Bij de bouwfase hebben wij rekening gehouden met inheritance cascade en semantiek. 
 ![](https://user-images.githubusercontent.com/45170095/140054118-18eb1f23-2562-4a72-96fb-b624bb9af801.png)
+![](https://user-images.githubusercontent.com/76013244/140656229-87e70e59-94e3-4119-81b8-03a8505d0cc9.png)
 
 # Integreren
 
